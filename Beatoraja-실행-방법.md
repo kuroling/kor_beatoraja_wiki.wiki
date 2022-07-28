@@ -43,6 +43,8 @@ pushd %~dp0
 java -Xms4g -Xmx4g -cp beatoraja.jar;ir/* bms.player.beatoraja.MainLoader
 popd
 
+수정한 beatoraja.bat 파일을 사용하여 beatoraja를 실행하기 바랍니다.
+
 ***
 
 **-modernchic에서 openjdk를 사용해 실행하는 방법(고급 사용자 용)**
@@ -67,6 +69,8 @@ set _JAVA_OPTIONS='-Dsun.java2d.opengl=true -Dawt.useSystemAAFontSettings=on -Ds
 pushd %~dp0
 start /abovenormal /wait /b jdk/bin/java -Xms4g -Xmx4g --module-path javafx-sdk/lib --add-modules=javafx.controls,javafx.fxml -XX:+UseShenandoahGC -XX:+ExplicitGCInvokesConcurrent -XX:+TieredCompilation -XX:+UseNUMA -XX:+AlwaysPreTouch -XX:-UsePerfData -XX:+UseThreadPriorities -XX:+ShowCodeDetailsInExceptionMessages -cp beatoraja.jar;ir/* bms.player.beatoraja.MainLoader
 popd
+
+수정한 beatoraja.bat 파일을 사용하여 beatoraja를 실행하기 바랍니다.
 
 ***
 
