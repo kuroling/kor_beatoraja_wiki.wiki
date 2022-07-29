@@ -1,0 +1,60 @@
+Beatoraja Resource 설정에선 Beatoraja에서 사용할 곡이 들어있는 경로 및 난이도표를 설정할 수 있습니다.
+
+**BMS Path**
+
++ 버튼을 통해 Beatoraja에서 사용할 곡이 들어 있는 경로를 지정할 수 있습니다.
+
+기존에 추가된 경로를 선택한 후, - 버튼을 통해 추가한 경로를 제거할 수 있습니다.
+
+**Table URL**
+
+빈칸에 사용할 난이도표의 링크를 입력한 후, + 버튼을 눌러 난이도표를 추가할 수 있습니다.
+
+기존에 추가된 난이도표를 선택한 후, - 버튼을 눌러 난이도표를 제거할 수 있습니다.
+
+**Update Song Database when starting**
+
+시작 시 곡 데이터베이스를 업데이트 합니다.
+
+**Update BMS database**
+
+BMS 데이터베이스를 수동으로 업데이트 합니다. 채보가 변경되었거나 BMS Path를 수정한 경우, 이 버튼을 눌러 업데이트 하기 바랍니다.
+
+**Load diffculty table**
+
+난이도표를 업데이트 합니다.
+
+**Rebuild BMS Database**
+
+BMS 데이터베이스를 재구성합니다. 
+
+***
+
+알려진 오류
+
+**BMS Path의 ipfs는 기본 경로로, 지워지지 않습니다.**
+
+**폴더 설정 시, BMS 곡 폴더와 하위 폴더를 구분하지 못해 곡을 추가한 후 정상적으로 표시되지 않는 현상이 있습니다.**
+
+BMS
+|-> Event
+      |-> song A
+      '-> song B
+|-> song C
+|-> song D
+'-> song E
+
+이런 형태의 구조를 가진 BMS 폴더를 경로에 추가한 경우, Event 하위 폴더의 곡을 로드하지 못합니다.
+
+이 경우
+
+BMS
+|-> Event
+      |-> song A
+      '-> song B
+'-> ETC
+      |-> song C
+      |-> song D
+      '-> song E
+
+이런 형태로 구조를 바꿔주시기 바랍니다.
