@@ -35,6 +35,8 @@ popd
 
 만약 java가 설치되지 않은 경우, [Oracle에서 제공하는 java](https://www.java.com/ko/download/) 를 다운로드한 후, 설치합니다.
 
+**주의 : Beatoraja는 64bit java 사용을 권장합니다.**
+
 그 후 다운로드한 beatoraja zip 파일의 압축을 푼 다음, beatoraja.bat 파일을 연 다음 다음과 같이 파일 내용을 변경합니다.
 
 REM *** Set system-wide "_JAVA_OPTIONS" environment variable to use OpenGL pipeline (improved performance of > 30% potentially. Also use anti-aliasing for non-LR2 fonts, and finally allow Swing framework to utilize AA and GTKLookAndFeel for config window. ***
@@ -49,6 +51,7 @@ popd
 
 **-modernchic에서 openjdk를 사용해 실행하는 방법(고급 사용자 용)**
 
+**주의 : Beatoraja는 64bit openjdk 사용을 권장합니다.**
 
 Openjdk를 사용해 실행하는 경우, Openjdk 및 Javafx가 있어야 Beatoraja를 실행할 수 있습니다.
 
@@ -87,3 +90,17 @@ popd
 **32bit OS 구동 방법**
 
 32bit OS의 경우 -Xms1.6g -Xmx1.6g로 설정하기 바랍니다.
+
+***
+
+**알려진 실행 오류**
+
+64bit OS에 32bit java를 설치하여 제대로 실행이 되지 않은 사례가 보고되었습니다.
+
+java 설치 후 환경 변수 설정이 제대로 되지 않아 실행이 되지 않은 사례가 보고되었습니다.
+
+Openjdk 사용 시, javafx가 없어 실행이 되지 않은 사례가 보고되었습니다.
+
+Beatoraja는 인텔 HD3000 이하의 내장 그래픽 카드에서는 제대로 동작하지 않습니다. 
+
+
