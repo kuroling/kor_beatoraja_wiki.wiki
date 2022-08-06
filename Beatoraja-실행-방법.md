@@ -53,7 +53,7 @@ OS 버전에 맞는 [Openjdk17](https://docs.aws.amazon.com/ko_kr/corretto/lates
 
 다운로드한 javafx의 내용을 beatoraja/javafx-sdk 폴더로 이동합니다.
 
-그 후, beatoraja.bat 파일을 [이 파일로](https://github.com/kuroling/kor_beatoraja_wiki/blob/main/beatoraja%20bat/beatoraja-openjdk.bat) 변경합니다.
+그 후, beatoraja.bat 파일을 **[이 파일로](https://github.com/kuroling/kor_beatoraja_wiki/blob/main/beatoraja%20bat/beatoraja-openjdk.bat)** 변경합니다.
 
 수정한 beatoraja.bat 파일을 사용하여 beatoraja를 실행합니다.
 
