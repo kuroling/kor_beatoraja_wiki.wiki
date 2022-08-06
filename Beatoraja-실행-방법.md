@@ -19,7 +19,7 @@ Beatoraja는 **https://mocha-repository.info/download.php 에서** 다운로드 
 
 다운로드한 zip 파일의 압축을 푼 후, 압축을 푼 디렉토리 안에 있는 beatoraja.exe 파일을 삭제합니다.
 
-그 다음, 메모장을 이용해 다음 내용을 복사한 후 [beatoraja.bat](https://github.com/kuroling/kor_beatoraja_wiki/blob/main/beatoraja%20bat/beatoraja-jre64.bat) 파일을 생성합니다.
+그 다음, 메모장을 이용해 다음 내용을 복사한 후 **[beatoraja.bat](https://github.com/kuroling/kor_beatoraja_wiki/blob/main/beatoraja%20bat/beatoraja-jre64.bat)** 파일을 생성합니다.
 
 (beatoraja.bat 파일은 압축을 푼 파일이 있는 디렉토리에 있어야 정상적으로 동작합니다.)
 
