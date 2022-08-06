@@ -33,15 +33,9 @@ Beatoraja는 **https://mocha-repository.info/download.php 에서** 다운로드 
 
 **주의 : Beatoraja는 64bit java 사용을 권장합니다.**
 
-그 후 다운로드한 beatoraja zip 파일의 압축을 푼 다음, beatoraja.bat 파일을 연 다음 다음과 같이 파일 내용을 변경합니다.
+다운로드한 beatoraja zip 파일의 압축을 푼 다음, beatoraja.bat 파일의 내용을 **[해당 파일로](https://github.com/kuroling/kor_beatoraja_wiki/blob/main/beatoraja%20bat/beatoraja-java.bat)** 변경합니다.
 
-REM *** Set system-wide "_JAVA_OPTIONS" environment variable to use OpenGL pipeline (improved performance of > 30% potentially. Also use anti-aliasing for non-LR2 fonts, and finally allow Swing framework to utilize AA and GTKLookAndFeel for config window. ***
-set _JAVA_OPTIONS='-Dsun.java2d.opengl=true -Dawt.useSystemAAFontSettings=on -Dswing.aatext=true -Dswing.defaultlaf=com.sun.java.swing.plaf.gtk.GTKLookAndFeel' -Dfile.encoding="UTF-8"
-pushd %~dp0
-java -Xms4g -Xmx4g -cp beatoraja.jar;ir/* bms.player.beatoraja.MainLoader
-popd
-
-수정한 beatoraja.bat 파일을 사용하여 beatoraja를 실행하기 바랍니다.
+변경한 .bat 파일을 실행하여 beatoraja를 실행합니다.
 
 ***
 
