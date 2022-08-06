@@ -35,7 +35,7 @@ Beatoraja는 **https://mocha-repository.info/download.php 에서** 다운로드 
 
 다운로드한 beatoraja zip 파일의 압축을 푼 다음, beatoraja.bat 파일의 내용을 **[이 파일로](https://github.com/kuroling/kor_beatoraja_wiki/blob/main/beatoraja%20bat/beatoraja-java.bat)** 변경합니다.
 
-변경한 .bat 파일을 실행하여 beatoraja를 실행합니다.
+수정한 beatoraja.bat 파일을 사용하여 beatoraja를 실행합니다.
 
 ***
 
@@ -47,23 +47,15 @@ Openjdk를 사용해 실행하는 경우, Openjdk 및 Javafx가 있어야 Beator
 
 OS 버전에 맞는 [Openjdk17](https://docs.aws.amazon.com/ko_kr/corretto/latest/corretto-17-ug/downloads-list.html) 또는 [Openjdk18](https://docs.aws.amazon.com/corretto/latest/corretto-18-ug/downloads-list.html)와, [Javafx](https://gluonhq.com/products/javafx/)를 다운로드 합니다.
 
-
 다운로드한 beatoraja.zip 파일의 압축을 푼 후, jdk 폴더와 javafx-sdk 폴더를 압축을 푼 폴더 안에 생성합니다.
 
 다운로드한 Openjdk의 내용을 beatoraja/jdk 폴더로 이동합니다.
 
 다운로드한 javafx의 내용을 beatoraja/javafx-sdk 폴더로 이동합니다.
 
-그 후, beatoraja.bat 파일의 내용을 다음과 같이 변경합니다.
+그 후, beatoraja.bat 파일을 [이 파일로](https://github.com/kuroling/kor_beatoraja_wiki/blob/main/beatoraja%20bat/beatoraja-openjdk.bat) 변경합니다.
 
-
-REM *** Set system-wide "_JAVA_OPTIONS" environment variable to use OpenGL pipeline (improved performance of > 30% potentially. Also use anti-aliasing for non-LR2 fonts, and finally allow Swing framework to utilize AA and GTKLookAndFeel for config window. ***
-set _JAVA_OPTIONS='-Dsun.java2d.opengl=true -Dawt.useSystemAAFontSettings=on -Dswing.aatext=true -Dswing.defaultlaf=com.sun.java.swing.plaf.gtk.GTKLookAndFeel' -Dfile.encoding="UTF-8"
-pushd %~dp0
-start /abovenormal /wait /b jdk/bin/java -Xms4g -Xmx4g --module-path javafx-sdk/lib --add-modules=javafx.controls,javafx.fxml -XX:+UseShenandoahGC -XX:+ExplicitGCInvokesConcurrent -XX:+TieredCompilation -XX:+UseNUMA -XX:+AlwaysPreTouch -XX:-UsePerfData -XX:+UseThreadPriorities -XX:+ShowCodeDetailsInExceptionMessages -cp beatoraja.jar;ir/* bms.player.beatoraja.MainLoader
-popd
-
-수정한 beatoraja.bat 파일을 사용하여 beatoraja를 실행하기 바랍니다.
+수정한 beatoraja.bat 파일을 사용하여 beatoraja를 실행합니다.
 
 ***
 
