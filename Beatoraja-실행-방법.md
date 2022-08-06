@@ -33,7 +33,7 @@ Beatoraja는 **https://mocha-repository.info/download.php 에서** 다운로드 
 
 **주의 : Beatoraja는 64bit java 사용을 권장합니다.**
 
-다운로드한 beatoraja zip 파일의 압축을 푼 다음, beatoraja.bat 파일의 내용을 **[해당 파일로](https://github.com/kuroling/kor_beatoraja_wiki/blob/main/beatoraja%20bat/beatoraja-java.bat)** 변경합니다.
+다운로드한 beatoraja zip 파일의 압축을 푼 다음, beatoraja.bat 파일의 내용을 **[이 파일로](https://github.com/kuroling/kor_beatoraja_wiki/blob/main/beatoraja%20bat/beatoraja-java.bat)** 변경합니다.
 
 변경한 .bat 파일을 실행하여 beatoraja를 실행합니다.
 
