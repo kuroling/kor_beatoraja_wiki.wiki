@@ -22,9 +22,15 @@ Beatoraja는 **https://mocha-repository.info/download.php 에서** 다운로드 
 그 다음, 메모장을 이용해 다음 내용을 복사한 후 beatoraja.bat 파일을 생성합니다. (beatoraja.bat 파일은 압축을 푼 파일이 있는 디렉토리에 있어야 정상적으로 동작합니다.)
 
 REM *** Set system-wide "_JAVA_OPTIONS" environment variable to use OpenGL pipeline (improved performance of > 30% potentially. Also use anti-aliasing for non-LR2 fonts, and finally allow Swing framework to utilize AA and GTKLookAndFeel for config window. ***
-set _JAVA_OPTIONS='-Dsun.java2d.opengl=true -Dawt.useSystemAAFontSettings=on -Dswing.aatext=true -Dswing.defaultlaf=com.sun.java.swing.plaf.gtk.GTKLookAndFeel' -Dfile.encoding="UTF-8"
+
+set _JAVA_OPTIONS='-Dsun.java2d.opengl=true -Dawt.useSystemAAFontSettings=on -Dswing.aatext=true 
+
+-Dswing.defaultlaf=com.sun.java.swing.plaf.gtk.GTKLookAndFeel' -Dfile.encoding="UTF-8"
+
 pushd %~dp0
+
 .\jre\bin\java.exe -Xms4g -Xmx4g -cp beatoraja.jar;ir/* bms.player.beatoraja.MainLoader
+
 popd
 
 생성한 beatoraja.bat 파일을 실행하여 beatoraja를 실행하기 바랍니다.
