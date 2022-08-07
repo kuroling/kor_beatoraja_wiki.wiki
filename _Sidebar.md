@@ -1,6 +1,7 @@
 ## 시작하기
 
 * [Beatoraja 실행 방법](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95)
+* [Beatoraja 빠르게 시작하기(윈도우)](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatroaja-Quick-Start)
 
 ***
 
