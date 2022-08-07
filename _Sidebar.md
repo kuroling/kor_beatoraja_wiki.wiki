@@ -1,0 +1,23 @@
+## 시작하기
+
+* [Beatoraja 실행 방법](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95)
+
+***
+
+### Beatoraja 설정 페이지
+* [Beatoraja Video](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Video-%EC%84%A4%EC%A0%95)
+* [Beatoraja Audio](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Audio-%EC%84%A4%EC%A0%95)
+* [Beatoraja Input](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Input-%EC%84%A4%EC%A0%95)
+* [Beatoraja Resource](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Resource-%EC%84%A4%EC%A0%95)
+* [Beatoraja Other](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Other-%EC%84%A4%EC%A0%95)
+
+***
+
+### Beatoraja 일반
+* [Beatoraja 단축키](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-%EB%8B%A8%EC%B6%95%ED%82%A4)
+
+***
+
+### BMS 일반
+
+* [난이도표](https://github.com/kuroling/kor_beatoraja_wiki/wiki/%EB%82%9C%EC%9D%B4%EB%8F%84%ED%91%9C)
