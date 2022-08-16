@@ -1,5 +1,7 @@
 Beatoraja Audio 설정 페이지에선 사운드 출력과 관련된 설정을 변경할 수 있습니다.
 
+![audio](https://user-images.githubusercontent.com/110186517/184792873-70c744c6-34f3-4af9-9c22-4f15d47de44a.png)
+
 **Audio Output**
 
 OpenAL - OpenAL로 사운드를 출력합니다.
