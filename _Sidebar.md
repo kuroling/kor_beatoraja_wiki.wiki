@@ -22,6 +22,7 @@
 * [START KEY]
 * [SELECT KEY]
 * [START+SELECT KEY]
+* [키 설정 페이지]
 
 ***
 
