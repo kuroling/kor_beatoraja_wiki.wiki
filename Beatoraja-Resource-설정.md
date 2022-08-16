@@ -1,5 +1,7 @@
 Beatoraja Resource 설정에선 Beatoraja에서 사용할 곡이 들어있는 경로 및 난이도표를 설정할 수 있습니다.
 
+![Resource](https://user-images.githubusercontent.com/110186517/184793184-f579667a-ae86-406b-a2df-7ae1e457f5c9.png)
+
 **BMS Path**
 
 \+ 버튼을 통해 Beatoraja에서 사용할 곡이 들어 있는 경로를 지정할 수 있습니다.
@@ -11,6 +13,8 @@ Beatoraja Resource 설정에선 Beatoraja에서 사용할 곡이 들어있는 �
 빈칸에 사용할 난이도표의 링크를 입력한 후, + 버튼을 눌러 난이도표를 추가할 수 있습니다.
 
 기존에 추가된 난이도표를 선택한 후, - 버튼을 눌러 난이도표를 제거할 수 있습니다.
+
+Beatoraja에 기본적으로 포함된 난이도표에 대해서는, 아래를 참고하시기 바랍니다.
 
 **Update Song Database when starting**
 
@@ -27,6 +31,24 @@ BMS 데이터베이스를 수동으로 업데이트 합니다. 채보가 변경�
 **Rebuild BMS Database**
 
 BMS 데이터베이스를 재구성합니다. 
+
+
+***
+
+**Beatoraja 기본 내장 난이도표**
+
+다음 난이도표가 기본적으로 포함되어 있습니다
+
+- 통상 난이도표
+- 발광 난이도표
+- 2통상 난이도표
+- 2발광 난이도표
+- DP 통상 난이도표
+- DP 발광 난이도표
+- LN 난이도표
+- 발광 PMS 난이도표
+- 24키 난이도표
+- GLAssist
 
 ***
 
