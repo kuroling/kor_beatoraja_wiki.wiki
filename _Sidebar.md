@@ -22,7 +22,7 @@
 * [START KEY]
 * [SELECT KEY]
 * [START+SELECT KEY]
-* [키 설정 페이지]
+* [키 설정 페이지](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-%ED%82%A4-%EC%84%A4%EC%A0%95)
 
 ***
 
