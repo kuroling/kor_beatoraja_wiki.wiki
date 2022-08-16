@@ -1,5 +1,10 @@
 Beatoraja Video 설정 페이지에선 화면 출력과 관련된 설정을 변경할 수 있습니다.
 
+
+![video](https://user-images.githubusercontent.com/110186517/184792630-b88c7a6e-071e-45c8-a76f-40edc6fd9687.png)
+
+
+
 **Dispaly Mode**
 
 WINDOW - 창 모드로 실행합니다.
@@ -12,37 +17,7 @@ FULLSCREEN - 전체 화면으로 실행합니다.
 
 Beatoraja를 실행할 화면 해상도를 선택합니다.
 
-Beatoraja는 다음 해상도를 지원합니다.
-
-SD(640, 480)
-
-SVGA(800, 600)
-
-XGA(1024, 768)
-
-HD(1280, 720)
-
-QUADVGA(1280, 960)
-
-FWXGA(1366, 768)
-
-SXGAPLUS(1400, 1050)
-
-HDPLUS(1600, 900)
-
-UXGA(1600, 1200)
-
-WSXGAPLUS(1680,1050)
-
-FULLHD(1920, 1080)
-
-WUXGA(1920, 1200)
-
-QXGA(2048, 1536)
-
-WQHD(2560, 1440)
-
-ULTRAHD(3840, 2160)
+Beatoraja는 SD(640, 480) 부터 ULTRAHD(3840, 2160) 까지의 해상도를 지원합니다.
 
 **Vsync**
 
