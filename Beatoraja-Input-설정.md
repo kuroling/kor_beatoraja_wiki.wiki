@@ -2,9 +2,11 @@ Beatoraja Input 설정에선 입력과 관련된 설정을 변경할 수 있습�
 
 **주의 : 이 설정에선 게임에서 사용하는 키를 변경하는 기능이 없습니다. 게임에서 사용하는 키를 변경하는 경우, 비토라자를 실행한 후 숫자 키 6을 눌러 변경하기 바랍니다.**
 
+![Input](https://user-images.githubusercontent.com/110186517/184793032-04f9ce0d-8caa-4738-b785-9cbce09c5f03.png)
+
 **MODE**
 
-설정할 키 모드를 결정합니다. 
+설정할 키 모드를 선택합니다. 
 
 **Minimum input duration(ms)**
 
