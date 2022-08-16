@@ -1,5 +1,7 @@
 Beatoraja IR 설정 페이지에선 IR(Internet Ranking)과 관련된 설정을 변경할 수 있습니다.
 
+![IR](https://user-images.githubusercontent.com/110186517/184801759-fe1ad2c5-2dce-4afc-afb4-7d746a1c749e.png)
+
 **IR**
 
 Beatoraja에서 설정할 IR을 선택합니다. Beatoraja는 다음 IR을 지원합니다.
