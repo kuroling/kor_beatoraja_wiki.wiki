@@ -8,11 +8,11 @@ Beatoaja는 5키 / 7키 / PMS / 24키에서 각각 다른 판정 값을 사용�
 
 |5키 노트|PG|GREAT|GOOD|BAD|공POOR|
 |---|---|---|---|---|---|
-|Very Easy(125%)|
+|Very Easy(125%)|±25ms|±62ms|±125ms|±187ms|+500ms / -150ms|
 |Easy(100%)|±20ms|±50ms|±100ms|±150ms|+500ms / -150ms|
-|NORMAL(75%)|
-|HARD(50%)|
-|VERYHARD(25%)|
+|NORMAL(75%)|±15ms|±37ms|±75ms|±112ms|+500ms / -150ms|
+|HARD(50%)|±10ms|±25ms|±50ms|±75ms|+500ms / -150ms|
+|VERYHARD(25%)|±5ms|±12ms|±25ms|±37ms|+500ms / -150ms|
 
 |5키 스크래치|PG|GREAT|GOOD|BAD|공POOR|
 |---|---|---|---|---|---|
@@ -24,11 +24,11 @@ Beatoaja는 5키 / 7키 / PMS / 24키에서 각각 다른 판정 값을 사용�
 
 |5키 롱노트|PG|GREAT|GOOD|BAD|
 |---|---|---|---|---|
-|Very Easy(125%)|
+|Very Easy(125%)|±150ms|±187ms|±250ms|±312ms|
 |Easy(100%)|±120ms|±150ms|±200ms|±250ms|
-|NORMAL(75%)|
-|HARD(50%)|
-|VERYHARD(25%)|
+|NORMAL(75%)|±90ms|±112ms|±150ms|±187ms|
+|HARD(50%)|±60ms|±75ms|±100ms|±125ms|
+|VERYHARD(25%)|±30ms|±37ms|±50ms|±62ms|
 
 |5키 롱스크래치|PG|GREAT|GOOD|BAD|
 |---|---|---|---|---|
@@ -105,20 +105,21 @@ Beatoaja는 5키 / 7키 / PMS / 24키에서 각각 다른 판정 값을 사용�
 
 |24키 노트|PG|GREAT|GOOD|BAD|공POOR|
 |---|---|---|---|---|---|
-|Very Easy(125%)|
+|Very Easy(125%)|±37ms|±112ms|±250ms|±300ms / -400ms|+650ms / -200ms|
 |Easy(100%)|±30ms|±90ms|±200ms|+240ms / -320ms|+650ms / -200ms|
-|NORMAL(75%)|
-|HARD(50%)|
-|VERYHARD(25%)|
+|NORMAL(75%)|±22ms|±67ms|±150ms|+180ms / -240ms|+650ms / -200ms|
+|HARD(50%)|±15ms|±45ms|±100ms|+120ms / -160ms|+650ms / -200ms|
+|VERYHARD(25%)|±7ms|±22ms|50ms|+60ms / -80ms|+650ms / -200ms|
 
 
 |24키 롱노트|PG|GREAT|GOOD|BAD|
 |---|---|---|---|---|
-|Very Easy(125%)|
-|Easy(100%)|-160ms / +25ms|-200ms / +75ms|-260ms / +140ms|+240ms / -320ms|
-|NORMAL(75%)|
-|HARD(50%)|
-|VERYHARD(25%)|
+|Very Easy(125%)|+31ms / -200ms|+93ms / -200ms|+175ms / -285ms|+300ms / -400ms|
+|Easy(100%)|+25ms / -160ms|+75ms / -200ms|+140ms / -260ms|+240ms / -320ms|
+|NORMAL(75%)|+18ms / -120ms|+56ms / -150ms|+105ms / -195ms|+180ms / -240ms|
+|HARD(50%)|+12ms / -80ms|+37ms / -100ms|+70ms / -130ms|+120ms / -160ms|
+|VERYHARD(25%)|+6ms / -40ms|+18ms / -50ms|+35ms / -65ms|+60ms / -80ms|
 
+* 24키는 별도의 스크래치 보정이 없습니다.
 
 </details>
