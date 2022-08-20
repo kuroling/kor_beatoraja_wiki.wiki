@@ -29,6 +29,7 @@
 ### Beatoraja 일반
 * [Beatoraja 단축키](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-%EB%8B%A8%EC%B6%95%ED%82%A4)
 * [Practice Mode](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Practice)
+* [Beatoraja 게이지 증감량](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-%EA%B2%8C%EC%9D%B4%EC%A7%80-%EC%A6%9D%EA%B0%90%EB%9F%89)
 
 ***
 
