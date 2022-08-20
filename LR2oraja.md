@@ -32,4 +32,4 @@ LR2oraja 특징
 
 4. TOTAL 계산이 LR2와 동일하게 변경됩니다.
 
-5. 인터넷 랭킹이 지원되지 않습니다.
+5. Beatoraja의 원래 인터넷 랭킹이 지원되지 않습니다. 대신 [Bokutachi](https://bokutachi.xyz/)에서 인터넷 랭킹을 지원하고 있습니다.
