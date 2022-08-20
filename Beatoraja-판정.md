@@ -47,35 +47,35 @@ Beatoaja는 5키 / 7키 / PMS / 24키에서 각각 다른 판정 값을 사용�
 
 |7키 노트|PG|GREAT|GOOD|BAD|공POOR|
 |---|---|---|---|---|---|
-|Very Easy(125%)|
+|Very Easy(125%)|±25ms|±75ms|±187ms|+275ms / -350ms|+500ms / -150ms|
 |Easy(100%)|±20ms|±60ms|±150ms|+220ms / -280ms|+500ms / -150ms|
-|NORMAL(75%)|
-|HARD(50%)|
-|VERYHARD(25%)|
+|NORMAL(75%)|±15ms|±45ms|±112ms|+165ms / -210ms|+500ms / -150ms|
+|HARD(50%)|±10ms|±30ms|±75ms|+110ms / -140ms|+500ms / -150ms|
+|VERYHARD(25%)|±5ms|±15ms|±37ms|+55ms / -70ms|+500ms / -150ms|
 
 |7키 스크래치|PG|GREAT|GOOD|BAD|공POOR|
 |---|---|---|---|---|---|
-|Very Easy(125%)|
-|Easy(100%)|±30ms|±70ms|±160ms|+230ms / -290ms|+500ms /-160ms|
-|NORMAL(75%)|
-|HARD(50%)|
-|VERYHARD(25%)|
+|Very Easy(125%)|±37ms|±87ms|±200ms|+287ms / -362ms|+500ms / -160ms|
+|Easy(100%)|±30ms|±70ms|±160ms|+230ms / -290ms|+500ms / -160ms|
+|NORMAL(75%)|±22ms|±52ms|±120ms|+172ms / -217ms|+500ms / -160ms|
+|HARD(50%)|±15ms|±35ms|±80ms|+115ms / -145ms|+500ms / -160ms|
+|VERYHARD(25%)|±7ms|±17ms|±40ms|+57ms / -72ms|+500ms / -160ms|
 
 |7키 롱노트|PG|GREAT|GOOD|BAD|
 |---|---|---|---|---|
-|Very Easy(125%)|
+|Very Easy(125%)|±150ms|±200ms|±250ms|+275ms / -350ms|
 |Easy(100%)|±120ms|±160ms|±200ms|+220ms / -280ms|
-|NORMAL(75%)|
-|HARD(50%)|
-|VERYHARD(25%)|
+|NORMAL(75%)|±90ms|±120ms|±150ms|+165ms / -210ms|
+|HARD(50%)|±60ms|±80ms|±100ms|+110ms / -140ms|
+|VERYHARD(25%)|±30ms|±40ms|±50ms|+55ms / -70ms|
 
 |7키 롱스크래치|PG|GREAT|GOOD|BAD|
 |---|---|---|---|---|
-|Very Easy(125%)|
+|Very Easy(125%)|±162ms|±212ms|±262ms|+287ms / -362ms|
 |Easy(100%)|±130ms|±170ms|±210ms|+230ms / -290ms|
-|NORMAL(75%)|
-|HARD(50%)|
-|VERYHARD(25%)|
+|NORMAL(75%)|±97ms|±127ms|±157ms|+172ms / -217ms|
+|HARD(50%)|±65ms|±85ms|±105ms|+115ms / -145ms|
+|VERYHARD(25%)|±32ms|±42ms|±52ms|+57ms / -72ms|
 
 </details>
 
