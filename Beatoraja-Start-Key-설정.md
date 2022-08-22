@@ -2,7 +2,7 @@ START KEY 설정 페이지에서는 게임 플레이 옵션과 관련된 설정�
 
 * 기본적으로 START KEY는 Q로 할당되어 있습니다. 이 설정은 [키 설정 페이지](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-%ED%82%A4-%EC%84%A4%EC%A0%95)를 이용해 변경할 수 있습니다.
 
-* 이 페이지는 기본 동봉 스킨인 modernchic의 영문 버전으로 작성되었습니다.
+* 이 페이지는 기본 동봉 스킨인 modernchic의 영문 버전을 기반으로 작성되었습니다.
 
 ***
 ![20220822_221350_Music_Select](https://user-images.githubusercontent.com/110186517/185966948-5a8d3881-b8f1-4f71-aaf1-f45f8df2e8cb.png)
