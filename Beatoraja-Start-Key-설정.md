@@ -37,7 +37,7 @@ S-RAN+ : 슈퍼 랜덤과 동일하나, 스크래치도 섞어서 배치합니�
 
 **Key 3** : 플레이 시 사용할 게이지를 선택합니다.
 
-*[게이지의 증감량](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-%EA%B2%8C%EC%9D%B4%EC%A7%80-%EC%A6%9D%EA%B0%90%EB%9F%89)
+* [게이지의 증감량](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-%EA%B2%8C%EC%9D%B4%EC%A7%80-%EC%A6%9D%EA%B0%90%EB%9F%89)
 
 AS EASY - 어시스트 이지 게이지로 플레이합니다.
 
