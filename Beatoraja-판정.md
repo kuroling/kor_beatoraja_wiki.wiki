@@ -2,7 +2,6 @@ Beatoaja는 5키 / 7키 / PMS / 24키에서 각각 다른 판정 값을 사용�
 
 **롱노트 판정은 CN / HCN모드에서 롱노트 떼는 판정에 사용하는 값입니다. 입력은 노트 판정입니다.**
 
-
 <details>
 <summary>5키</summary>
 
@@ -16,11 +15,11 @@ Beatoaja는 5키 / 7키 / PMS / 24키에서 각각 다른 판정 값을 사용�
 
 |5키 스크래치|PG|GREAT|GOOD|BAD|공POOR|
 |---|---|---|---|---|---|
-|Very Easy(125%)|
+|Very Easy(125%)|±37ms|±75ms|±137ms|±200ms|+500ms / -150ms|
 |Easy(100%)|±30ms|±60ms|±110ms|±160ms|+500ms / -150ms|
-|NORMAL(75%)|
-|HARD(50%)|
-|VERYHARD(25%)|
+|NORMAL(75%)|±22ms|±45ms|±82ms|±120ms|+500ms / -150ms|
+|HARD(50%)|±15ms|±30ms|±55ms|±80ms|+500ms / -150ms|
+|VERYHARD(25%)|±7ms|±15ms|±27ms|±40ms|+500ms / -150ms|
 
 |5키 롱노트|PG|GREAT|GOOD|BAD|
 |---|---|---|---|---|
@@ -32,11 +31,11 @@ Beatoaja는 5키 / 7키 / PMS / 24키에서 각각 다른 판정 값을 사용�
 
 |5키 롱스크래치|PG|GREAT|GOOD|BAD|
 |---|---|---|---|---|
-|Very Easy(125%)|
+|Very Easy(125%)|±152ms|±200ms|±137ms|±325ms|
 |Easy(100%)|±130ms|±160ms|±110ms|±260ms|
-|NORMAL(75%)|
-|HARD(50%)|
-|VERYHARD(25%)|
+|NORMAL(75%)|±87ms|±120ms|±82ms|±195ms||
+|HARD(50%)|±65ms|±80ms|±55ms|±130ms|
+|VERYHARD(25%)|±32ms|±40ms|±27ms|±65ms|
 
 * 현재 5키 롱스크래치 코드 210ms가 아닌 110ms로 작성되어 있는 상태입니다. 210ms로 수정되면 반영 예정입니다.
 
@@ -84,19 +83,19 @@ Beatoaja는 5키 / 7키 / PMS / 24키에서 각각 다른 판정 값을 사용�
 
 |PMS 노트|PG|GREAT|GOOD|BAD|공POOR|
 |---|---|---|---|---|---|
-|Very Easy(133%)|
+|Very Easy(133%)|±26ms|±66ms|±155ms|±243ms|+500ms / -175ms|
 |Easy(100%)|±20ms|±50ms|±117ms|±183ms|+500ms / -175ms|
-|NORMAL(70%)|
-|HARD(50%)|
-|VERYHARD(33%)|
+|NORMAL(70%)|±14ms|±35ms|±81ms|±128ms|+500ms / -175ms|
+|HARD(50%)|±10ms|±25ms|±58ms|±91ms|+500ms / -175ms|
+|VERYHARD(33%)|±6ms|±16ms|±38ms|±60ms|+500ms / -175ms|
 
 |PMS 롱노트|PG|GREAT|GOOD|BAD|
 |---|---|---|---|---|
-|Very Easy(133%)|
+|Very Easy(133%)|±159ms|±199ms|±288ms|±376ms|
 |Easy(100%)|±120ms|±150ms|±217ms|±283ms|
-|NORMAL(70%)|
-|HARD(50%)|
-|VERYHARD(33%)|
+|NORMAL(70%)|±84ms|±105ms|±151ms|±198ms|
+|HARD(50%)|±60ms|±75ms|±108ms|±141ms|
+|VERYHARD(33%)|±39ms|±49ms|±71ms|±93ms|
 
 </details>
 
