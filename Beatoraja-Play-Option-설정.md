@@ -190,7 +190,7 @@ BPM을 표시합니다. (곡의 처음 및 변속이 있는 부분에서 BPM이 
 
 **Mark processed note**
 
-*처리된 노트가 다른 색상으로 표시됩니다. (Fast 판정이 난 노트 구분 용도)
+* 처리된 노트가 다른 색상으로 표시됩니다. (Fast 판정이 난 노트 구분 용도)
 
 이 설정은 게임에서 [SELECT KEY](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Select-Key-%EC%84%A4%EC%A0%95)를 사용해 변경할 수 있습니다.
 
