@@ -21,7 +21,7 @@
 ### Beatoraja 인게임 설정 페이지
 * [START KEY](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Start-Key-%EC%84%A4%EC%A0%95)
 * [SELECT KEY](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Select-Key-%EC%84%A4%EC%A0%95)
-* [START+SELECT KEY](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Start-&-Select-Key-%EC%84%A4%EC%A0%95)
+* [START+SELECT KEY](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Start-%EF%BC%8B-Select-Key-%EC%84%A4%EC%A0%95)
 * [키 설정 페이지](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-%ED%82%A4-%EC%84%A4%EC%A0%95)
 
 ***
