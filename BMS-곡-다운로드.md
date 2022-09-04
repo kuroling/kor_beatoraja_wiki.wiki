@@ -1,0 +1,40 @@
+
+곡 다운로드
+
+다음 링크를 사용해 다운로드 하는 것을 추천합니다.
+
+**[BMS 2022 배포](https://gall.dcinside.com/board/view/?id=rhythmgame_new1&no=258132)**
+
+**[https://bms.kyouko.moe/](https://bms.kyouko.moe/)**
+
+* 현재 사이트 접속이 어려움
+
+***
+
+그 외 다운로드 링크
+
+**[GENOSIDE -BMS StarterPackage 2018- ](http://nekokan.dyndns.info/~lobsak/genocide/grade.html)**
+
+**[GENOSIDE -BMS StarterPackage-](http://nekokan.dyndns.info/~lobsak/genoside/)**
+
+**[BMS Starter Pack 2006-2009](http://www.yamajet.com/bmssp/guide.html)**
+
+**[LUMINOUS](http://l-bms.space/1st/download.html)**
+
+**[Luminous - Pure White](http://l-bms.space/2nd/download.html)**
+
+**[KBSP 2009](http://musicgamelab.com:88/KBSP2009.exe)**
+
+**[KBSP Polaris](https://k-bms.com/starter/polaris.jsp)**
+
+**[KBSP Primrose](https://k-bms.com/primrose/)**
+
+**[Sara(Scartch) 3rd](https://onedrive.live.com/?authkey=%21AGsLa3u5mkIaV6I&id=3F3FCF7E354956A6%21115&cid=3F3FCF7E354956A6)**
+
+**[PMS Database Package](https://drive.google.com/drive/folders/139uOXEGE6mE9KdM4FkQpy0gNFuqVoMhW)**
+
+**[PMS Database Package 220614 Patch](https://drive.google.com/drive/folders/139uOXEGE6mE9KdM4FkQpy0gNFuqVoMhW)**
+
+**[10K2S](https://drive.google.com/file/d/0B8mdLLS81sOzTTFLSU5yUzFDU00/view?resourcekey=0-7nv2LpyGqGCg0AKINfoTvg)**
+
+**[AcTioneer's 24Key](https://drive.google.com/file/d/1HoLuCcZ6gzxjofM8Rw-INQxp0EhE1oFY/view)**
