@@ -7,7 +7,7 @@
 
 **[https://bms.kyouko.moe/](https://bms.kyouko.moe/)**
 
-* 현재 사이트 접속이 어려움
+* 사이트 접속이 어려운 경우가 있습니다.
 
 ***
 
