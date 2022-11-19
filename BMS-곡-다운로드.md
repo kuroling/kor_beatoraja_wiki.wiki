@@ -5,9 +5,9 @@
 
 **[BMS 2022 배포](https://gall.dcinside.com/board/view/?id=rhythmgame_new1&no=258132)**
 
-**[https://bms.kyouko.moe/](https://bms.kyouko.moe/)**
+**[https://bms.kyouko.moe/](https://drive.google.com/drive/folders/1pJGq49KrF5St2Yfgp493oOKoDEIyZ6Hq)**
 
-* 사이트 접속이 어려운 경우가 있습니다.
+* https://bms.kyouko.moe/에서 구글 드라이브로 이전된 링크입니다.
 
 ***
 
