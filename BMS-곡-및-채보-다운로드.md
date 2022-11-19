@@ -9,7 +9,7 @@
 
 ***
 
-* 5키, PMS, 10키(5키 DP), 24키(DP 포함)
+**5키, PMS, 10키(5키 DP), 24키(DP 포함)**
 
 **[BMS 5Key Aery Pack](https://m.blog.naver.com/dlgudrnjs123/100202945007)**
 
