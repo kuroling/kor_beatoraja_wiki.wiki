@@ -7,7 +7,9 @@
 
 **[https://bms.kyouko.moe/](https://drive.google.com/drive/folders/1pJGq49KrF5St2Yfgp493oOKoDEIyZ6Hq)**
 
-* https://bms.kyouko.moe/에서 구글 드라이브로 이전된 링크입니다.
+* https://bms.kyouko.moe/ 에서 구글 드라이브로 이전된 링크입니다.
+
+* README 및 다운로드와 압축 해제 방법을 확인 후 사용하면 됩니다.
 
 ***
 
