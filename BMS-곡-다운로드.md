@@ -3,8 +3,6 @@
 
 다음 링크를 사용해 다운로드 하는 것을 추천합니다.
 
-**[BMS 2022 배포](https://gall.dcinside.com/board/view/?id=rhythmgame_new1&no=258132)**
-
 **[https://bms.kyouko.moe/](https://drive.google.com/drive/folders/1pJGq49KrF5St2Yfgp493oOKoDEIyZ6Hq)**
 
 * https://bms.kyouko.moe/ 에서 구글 드라이브로 이전된 링크입니다.
