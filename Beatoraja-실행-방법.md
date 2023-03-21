@@ -6,7 +6,7 @@ Beatoraja는 **https://mocha-repository.info/download.php 에서** 다운로드 
 
 [beatoraja-0.8.5-jre-win64](https://mocha-repository.info/download/beatoraja0.8.5-jre-win64.zip)
 
-[beatoraja-0.8.4-modernchic](https://mocha-repository.info/download/beatoraja0.8.5-modernchic.zip)
+[beatoraja-0.8.5-modernchic](https://mocha-repository.info/download/beatoraja0.8.5-modernchic.zip)
 
 -jre-win64로 끝나는 버전은 윈도우 64bit OS용 Java가 포함되어 배포되는 버전이나, 일본어 윈도우를 바탕으로 제작되어 있어 추가 설정이 필요합니다.
 
@@ -81,7 +81,7 @@ OS 버전에 맞는 [Openjdk17](https://docs.aws.amazon.com/ko_kr/corretto/lates
 
 java 설치 후 환경 변수 설정이 제대로 되지 않아 실행이 되지 않은 사례가 보고되었습니다.
 
-Openjdk 사용 시, javafx가 없어 실행이 되지 않은 사례가 보고되었습니다.
+Openjdk 사용 시, javafx가 없어 실행이 되지 않은 경우가 자주 발생합니다. javafx가 있는지 반드시 확인 바랍니다.
 
 Beatoraja는 인텔 HD3000 이하의 내장 그래픽 카드에서는 제대로 동작하지 않습니다. 
 
