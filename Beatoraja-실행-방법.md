@@ -45,7 +45,7 @@ Beatoraja는 **https://mocha-repository.info/download.php 에서** 다운로드 
 
 Openjdk를 사용해 실행하는 경우, Openjdk 및 Javafx가 있어야 Beatoraja를 실행할 수 있습니다.
 
-OS 버전에 맞는 [Openjdk17](https://docs.aws.amazon.com/ko_kr/corretto/latest/corretto-17-ug/downloads-list.html) 또는 [Openjdk18](https://docs.aws.amazon.com/corretto/latest/corretto-18-ug/downloads-list.html)와, [Javafx](https://gluonhq.com/products/javafx/)를 다운로드 합니다.
+OS 버전에 맞는 [Openjdk17](https://docs.aws.amazon.com/ko_kr/corretto/latest/corretto-17-ug/downloads-list.html) 또는 [Openjdk20](https://docs.aws.amazon.com/corretto/latest/corretto-20-ug/downloads-list.html)와, [Javafx](https://gluonhq.com/products/javafx/)를 다운로드 합니다.
 
 다운로드한 beatoraja.zip 파일의 압축을 푼 후, jdk 폴더와 javafx-sdk 폴더를 압축을 푼 폴더 안에 생성합니다.
 
