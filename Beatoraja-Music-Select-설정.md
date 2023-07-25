@@ -4,21 +4,21 @@ Beatoraja Music Select 설정에서는 Music Select 창과 관련된 설정을 �
 
 ![3](https://github.com/kuroling/kor_beatoraja_wiki/assets/110186517/332b8083-ac8f-4232-af90-98bfd0c5adfa)
 
-***First song selection list scroll***
+**First song selection list scroll**
 
 처음 스크롤을 할 때의 속도를 설정합니다.
 
-***After that***
+**After that**
 
 최초 스크롤 이후의 스크롤 속도를 설정합니다.
 
-***Enable folder lamps***
+**Enable folder lamps**
 
 폴더 램프 기능을 활성화합니다.
 
 각 폴더에 있는 곡의 클리어 램프에 따라 폴더 램프가 켜집니다.(기준은 가장 낮은 램프)
 
-***Play previe music***
+**Play previe music**
 
 프리뷰 뮤직의 재생 방법을 선택합니다.
 
@@ -28,6 +28,6 @@ Beatoraja Music Select 설정에서는 Music Select 창과 관련된 설정을 �
 
   Loop : 반복 재생합니다.
 
-***RANDOM SELECT***
+**RANDOM SELECT**
 
 폴더 안에 RANDOM SELECT 기능을 추가하여, 해당 폴더에 있는 곡을 랜덤으로 플레이 할 수 있게 합니다.
