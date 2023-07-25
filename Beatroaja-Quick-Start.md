@@ -30,7 +30,7 @@
 
     Audio Output을 OpenAL에서 PortAudio로 변경 후, 출력할 장치를 Audio Driver Name에서 선택합니다.
 
-    Audio Buffer Size를 기본 설정에서 64, 32 등으로 낮춰서 실행합니다. (재생에 문제가 없는 수준으로 낮춰줍니다.)
+    Audio Buffer Size를 기본 설정에서 128 등으로 낮춰서 실행합니다. (재생에 문제가 없는 수준으로 낮춰줍니다.)
 
 3. Input 탭의 다음 설정을 변경합니다.
 
