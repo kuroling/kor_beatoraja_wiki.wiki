@@ -18,7 +18,7 @@ Beatoraja Music Select 설정에서는 Music Select 창과 관련된 설정을 �
 
 각 폴더에 있는 곡의 클리어 램프에 따라 폴더 램프가 켜집니다.(기준은 가장 낮은 램프)
 
-**Show No Song Existing Bar
+**Show No Song Existing Bar**
 
 폴더에 존재하지 않는 곡을 보여줍니다.
 
