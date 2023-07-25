@@ -11,7 +11,7 @@
 * [Audio](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Audio-%EC%84%A4%EC%A0%95)
 * [Input](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Input-%EC%84%A4%EC%A0%95)
 * [Resource](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Resource-%EC%84%A4%EC%A0%95)
-* [Music Select]
+* [Music Select](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Music-Select-%EC%84%A4%EC%A0%95)
 * [Play Option](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Play-Option-%EC%84%A4%EC%A0%95)
 * [Other](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-Other-%EC%84%A4%EC%A0%95)
 * [IR](https://github.com/kuroling/kor_beatoraja_wiki/wiki/Beatoraja-IR-%EC%84%A4%EC%A0%95)
