@@ -1,5 +1,62 @@
 Beatoraja Resource 설정에선 Beatoraja에서 사용할 곡이 들어있는 경로 및 난이도표를 설정할 수 있습니다.
 
+![2](https://github.com/kuroling/kor_beatoraja_wiki/assets/110186517/6eeb8b93-aa28-4fc2-a5dd-158154b6bda9)
+
+**BMS Path**
+
+\+ 버튼을 통해 Beatoraja에서 사용할 곡이 들어 있는 경로를 지정할 수 있습니다.
+
+기존에 추가된 경로를 선택한 후, - 버튼을 통해 추가한 경로를 제거할 수 있습니다.
+
+**Table URL**
+
+빈칸에 사용할 난이도표의 링크를 입력한 후, + 버튼을 눌러 난이도표를 추가할 수 있습니다.
+
+기존에 추가된 난이도표를 선택한 후, - 버튼을 눌러 난이도표를 제거할 수 있습니다.
+
+위 아래 방향 버튼을 눌러 난이도표의 정렬 순서를 변경할 수 있습니다.
+
+**Check table status**
+
+선택한 난이도표를 정상적으로 불러올 수 있는지 확인합니다.
+
+**Load new tables**
+
+새로 추가한 난이도표를 불러옵니다.
+
+**Load selected tables**
+
+선택한 난이도표를 불러옵니다.
+
+**Reload all tables**
+
+모든 난이도표를 다시 불러옵니다.
+
+**Update Song Database when starting**
+
+시작 시 곡 데이터베이스를 업데이트 합니다.
+
+**Update Song Database when starting**
+
+시작 시 곡 데이터베이스를 업데이트 합니다.
+
+**Update BMS database**
+
+BMS 데이터베이스를 수동으로 업데이트 합니다. 채보가 변경되었거나 BMS Path를 수정한 경우, 이 버튼을 눌러 업데이트 하기 바랍니다.
+
+곡의 수에 따라 이 작업은 매우 오래 걸릴 수 있습니다.
+
+**Rebuild BMS Database**
+
+BMS 데이터베이스를 재구성합니다.
+
+곡의 수에 따라 이 작업은 매우 오래 걸릴 수 있습니다.
+
+
+***
+
+0.8.5 이전(~0.8.4 버전)
+
 ![Resource](https://user-images.githubusercontent.com/110186517/184793184-f579667a-ae86-406b-a2df-7ae1e457f5c9.png)
 
 **BMS Path**
