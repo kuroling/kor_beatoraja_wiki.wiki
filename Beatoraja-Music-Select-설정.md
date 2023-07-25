@@ -2,7 +2,7 @@ Beatoraja Music Select 설정에서는 Music Select 창과 관련된 설정을 �
 
 이 설정은 일반적으로 수정할 부분이 거의 없습니다.
 
-![3](https://github.com/kuroling/kor_beatoraja_wiki/assets/110186517/332b8083-ac8f-4232-af90-98bfd0c5adfa)
+![3](https://github.com/kuroling/kor_beatoraja_wiki/assets/110186517/30ae79d9-fcb5-430b-930a-09bc2b3428e9)
 
 **First song selection list scroll**
 
@@ -17,6 +17,14 @@ Beatoraja Music Select 설정에서는 Music Select 창과 관련된 설정을 �
 폴더 램프 기능을 활성화합니다.
 
 각 폴더에 있는 곡의 클리어 램프에 따라 폴더 램프가 켜집니다.(기준은 가장 낮은 램프)
+
+**Show No Song Existing Bar
+
+폴더에 존재하지 않는 곡을 보여줍니다.
+
+이 기능이 켜진 상태로 난이도표 폴더에 들어간 경우, 플레이어가 가지고 있지 않은 곡은 적색 이름으로 표시됩니다.
+
+이 기능이 꺼진 상태로 난이도표 폴더에 들어간 경우, 플레이어가 가지고 있지 않은 곡이 표시되지 않습니다.
 
 **Play previe music**
 
