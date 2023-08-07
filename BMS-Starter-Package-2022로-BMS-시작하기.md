@@ -6,9 +6,7 @@
 
 1. BMS Starter Package 2022 다운로드
 
-    https://trialgabber.github.io/BMS-Starter-Pack-2022/guide.html 페이지의 beatoraja0.8.5-bmssp2022 버튼을 눌러 다운로드 하거나,
-
-    [이 버튼](https://bmssp2022.bms.ms/BMSSP2022/beatoraja0.8.5-bmssp2022.zip) 을 눌러 다운로드 합니다.
+    https://trialgabber.github.io/BMS-Starter-Pack-2022/guide.html 페이지의 beatoraja0.8.5-bmssp2022 버튼을 눌러 다운로드 하거나, [이 버튼](https://bmssp2022.bms.ms/BMSSP2022/beatoraja0.8.5-bmssp2022.zip) 을 눌러 다운로드 합니다.
 
 2. 다운로드 받은 beatoraja0.8.5-bmssp2022.zip 파일의 압축을 해제합니다.
 
