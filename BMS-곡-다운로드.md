@@ -10,6 +10,8 @@
 
 [븜스팩](https://gall.dcinside.com/rhythmgame_new1/496412)
 
+[븜스팩패치](https://gall.dcinside.com/board/view/?id=rhythmgame_new1&no=551226&exception_mode=recommend&page=1)
+
   [구글 드라이브 다운로드 방법](https://docs.google.com/presentation/d/1H25N-6Rbw1YcIfhwGfedrxcYOpKk4NKn7qwUKXqCAsc/edit)
 
 ***
