@@ -16,6 +16,12 @@ Beatoraja Resource 설정에선 Beatoraja에서 사용할 곡이 들어있는 �
 
 위 아래 방향 버튼을 눌러 난이도표의 정렬 순서를 변경할 수 있습니다.
 
+ - 현재 비토라자 구동기에서 발광 / 통상 난이도표가 ribbit.xyz로 설정되어 있어 불러오지 못하는 현상이 있습니다. 다음 링크로 변경하여 사용 가능합니다.
+
+    발광 : https://darksabun.github.io/table/archive/insane1/
+
+    통상 : https://darksabun.github.io/table/archive/normal1/
+
 **Check table status**
 
 선택한 난이도표를 정상적으로 불러올 수 있는지 확인합니다.
