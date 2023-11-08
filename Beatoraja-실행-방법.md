@@ -2,11 +2,11 @@ Beatoraja는 **https://mocha-repository.info/download.php 에서** 다운로드 
 
 최신 릴리즈의 Beatoraja는 Latest Release 항목으로 제공됩니다.
 
-현재 [Mocha-ir](https://mocha-repository.info/download/) 에서 제공되는 최신 버전은 0.8.5 버전으로, 다음과 같이 제공되고 있습니다.
+현재 [Mocha-ir](https://mocha-repository.info/download/) 에서 제공되는 최신 버전은 0.8.6 버전으로, 다음과 같이 제공되고 있습니다.
 
-[beatoraja-0.8.5-jre-win64](https://mocha-repository.info/download/beatoraja0.8.5-jre-win64.zip)
+[beatoraja-0.8.6-jre-win64](https://mocha-repository.info/download/beatoraja0.8.6-jre-win64.zip)
 
-[beatoraja-0.8.5-modernchic](https://mocha-repository.info/download/beatoraja0.8.5-modernchic.zip)
+[beatoraja-0.8.6-modernchic](https://mocha-repository.info/download/beatoraja0.8.6-modernchic.zip)
 
 -jre-win64로 끝나는 버전은 윈도우 64bit OS용 Java가 포함되어 배포되는 버전이나, 일본어 윈도우를 바탕으로 제작되어 있어 추가 설정이 필요합니다.
 
@@ -45,9 +45,9 @@ Beatoraja는 **https://mocha-repository.info/download.php 에서** 다운로드 
 
 Openjdk를 사용해 실행하는 경우, Openjdk 및 Javafx가 있어야 Beatoraja를 실행할 수 있습니다.
 
-OS 버전에 맞는 [Openjdk17](https://docs.aws.amazon.com/ko_kr/corretto/latest/corretto-17-ug/downloads-list.html) 또는 [Openjdk20](https://docs.aws.amazon.com/corretto/latest/corretto-20-ug/downloads-list.html)와, [Javafx](https://gluonhq.com/products/javafx/)를 다운로드 합니다.
+OS 버전에 맞는 [Openjdk17](https://docs.aws.amazon.com/ko_kr/corretto/latest/corretto-17-ug/downloads-list.html) 또는 [Openjdk21](https://docs.aws.amazon.com/corretto/latest/corretto-21-ug/downloads-list.html)와, [Javafx](https://gluonhq.com/products/javafx/)를 다운로드 합니다.
 
-**주의 : 일반적으로 Openjdk 사용 시 LTS 버전 사용을 권장합니다. 해당 정보는 [여기서](https://endoflife.date/java) 확인할 수 있습니다.(Release에 LTS가 표기된 버전이 LTS 버전입니다. LTS 버전의 Openjdk는 17 / 21(예정)입니다.**
+**주의 : 일반적으로 Openjdk 사용 시 LTS 버전 사용을 권장합니다. 해당 정보는 [여기서](https://endoflife.date/java) 확인할 수 있습니다.(Release에 LTS가 표기된 버전이 LTS 버전입니다. LTS 버전의 Openjdk는 17 / 21입니다.**
 
 다운로드한 beatoraja.zip 파일의 압축을 푼 후, jdk 폴더와 javafx-sdk 폴더를 압축을 푼 폴더 안에 생성합니다.
 
