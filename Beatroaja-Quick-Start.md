@@ -14,7 +14,7 @@
 
 ***
 
-**Beatoraja 중요 설정 바꾸기**
+**Beatoraja 실행 전 설정 바꾸기**
 
 1. Video 탭의 다음 설정을 변경합니다.
 
@@ -46,22 +46,24 @@
 
     - **폴더의 양이 많은 경우, database 업데이트에 시간이 오래걸릴 수 있습니다.**
 
-5. Play Option 탭의 다음 설정을 변경합니다.
-
-    Enable Lanecover 체크를 해제합니다. (플레이 시 위쪽을 가리는 기능입니다. 필요한 사람은 그대로 체크)
-
-    Green Number를 변경합니다. (해당 값 만큼 노트가 화면에 출력됩니다.(단위 : ms))
-
-    BMS를 처음 하시는 분이라면, Notes Display Timing Auto Adjust를 체크합니다.
-
-    스크롤을 내리면 하단에 있는 Guage Auto Shift를 BEST CLEAR로 변경합니다.
-
-6. Skin을 설정합니다.
+5. Skin을 설정합니다.
 
     추가로 받은 스킨이 있다면 등록합시다.
 
     기본 스킨을 사용하는 경우, Category에서 MUSIC SELECT를 선택한 후, 언어를 변경합니다. (영어 / 일본어 / 중국어)
 
-7. Play를 눌러 Beatoraja를 실행합니다.
+6. Play를 눌러 Beatoraja를 실행합니다.
 
-    
+***
+
+**Beatoraja 인게임 설정 바꾸기**
+
+1. Q 버튼(START KEY)을 눌러 다음 설정을 변경합니다.
+
+    HI-SPEED FIX를 MAIN BPM으로 변경
+
+2. Q+W 버튼 또는 숫자 5를 눌러 다음 설정을 변경합니다.
+
+    GUAGE AUTO SHIFT를 BEST CLEAR로 변경
+
+3. NOTE DISPLAY TIME 및 JUDGE TIMING은 게임을 플레이 하면서 변경하면 됩니다.
