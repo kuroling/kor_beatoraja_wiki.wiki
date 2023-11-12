@@ -8,7 +8,7 @@
 
     https://trialgabber.github.io/BMS-Starter-Pack-2022/guide.html 페이지의 beatoraja0.8.6-bmssp2022 버튼을 눌러 다운로드 하거나, [이 버튼](https://bmssp2022.bms.ms/BMSSP2022/beatoraja0.8.6-bmssp2022.zip) 을 눌러 다운로드 합니다.
 
-2. 다운로드 받은 beatoraja0.8.5-bmssp2022.zip 파일의 압축을 해제합니다.
+2. 다운로드 받은 beatoraja0.8.6-bmssp2022.zip 파일의 압축을 해제합니다.
 
     압축을 해제할때는 코드페이지 '자동인식' 또는 '일본어'를 사용해 압축을 해제합니다.
 
