@@ -4,13 +4,13 @@
 
 **Beatoraja 다운로드**
 
-1. [mocha-ir](https://mocha-repository.info/download.php)에서 제공되는 최신 [Beatoraja (jre 버전)](https://mocha-repository.info/download/beatoraja0.8.5-jre-win64.zip)를 다운로드 합니다.
+1. [mocha-ir](https://mocha-repository.info/download.php)에서 제공되는 최신 [Beatoraja (jre 버전)](https://mocha-repository.info/download/beatoraja0.8.6-jre-win64.zip)를 다운로드 합니다.
 
 2. 다운로드 한 zip 파일의 압축을 풉니다.
 
-3. 압축을 푼 폴더 안의 beatoraja.exe 파일을 제거한 후, [beatoraja.bat](https://github.com/kuroling/kor_beatoraja_wiki/blob/main/beatoraja%20bat/beatoraja-jre64.bat) 파일을 생성합니다.
+3. 압축을 푼 폴더 안의 beatoraja.exe 파일을 제거한 후, 이 파일을 통해 [beatoraja.bat](https://github.com/kuroling/kor_beatoraja_wiki/blob/main/beatoraja%20bat/beatoraja-jre64.bat) 파일을 생성합니다.
 
-4. beatoraja.bat 파일을 실행하면 됩니다.
+4. beatoraja.bat 파일을 실행합니다.
 
 ***
 
