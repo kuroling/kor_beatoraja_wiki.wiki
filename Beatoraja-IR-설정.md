@@ -13,7 +13,7 @@ IR을 사용하기 위해서는, 사용하려는 IR에 회원가입을 해야 �
 
 **Set Primary**
 
-mocha 또는 MinIR 중, 어느 하나를 Main IR로 사용할 수 있습니다.
+mocha 또는 MinIR 중, 어느 하나를 Main IR로 사용할 수 있습니다. (둘 다 설정한 경우, Main IR로 설정하지 않은 IR도 같이 사용합니다.)
 
 **User ID**
 
