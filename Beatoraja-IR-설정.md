@@ -50,3 +50,5 @@ IR에서 점수를 가지고 옵니다.
 **[stella](https://stellabms.xyz/)** 에 연동을 하는 경우, MinIR에 가입을 해야 합니다.
 
 mocha와 MinIR을 동시에 사용할 수 있습니다. mocha와 MinIR 각각의 UserID와 Password를 설정한 경우, 양쪽을 동시에 사용할 수 있습니다.
+
+Betaoraja에 포함되어 배포되는 MinIR jar 파일의 버전이 낮아 연동이 되지 않는 경우가 있습니다. 이 경우, MinIR 홈페이지에서 별도로 다운로드 후 사용해야 합니다.
