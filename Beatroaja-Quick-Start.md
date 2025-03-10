@@ -4,7 +4,7 @@
 
 **Beatoraja 다운로드**
 
-1. [mocha-ir](https://mocha-repository.info/download.php)에서 제공되는 최신 [Beatoraja (jre 버전)](https://mocha-repository.info/download/beatoraja0.8.6-jre-win64.zip)를 다운로드 합니다.
+1. [mocha-ir](https://mocha-repository.info/download.php)에서 제공되는 최신 [Beatoraja (jre 버전)](https://mocha-repository.info/download/beatoraja0.8.8-jre-win64.zip)를 다운로드 합니다.
 
 2. 다운로드 한 zip 파일의 압축을 풉니다.
 
