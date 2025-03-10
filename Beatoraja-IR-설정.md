@@ -17,7 +17,7 @@ mocha 또는 MinIR 중, 어느 하나를 Main IR로 사용할 수 있습니다.
 
 **User ID**
 
-선택한 IR에서 사용하는 ID를 입력합니다.
+선택한 IR에서 사용하는 ID를 입력합니다. (ID는 email 주소 형태로 입력해야 합니다.)
 
 **Password**
 
