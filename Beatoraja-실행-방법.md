@@ -47,7 +47,7 @@ Openjdk를 사용해 실행하는 경우, Openjdk 및 Javafx가 있어야 Beator
 
 윈도우 10 이상을 사용하는 경우, **[이 파일](https://github.com/kuroling/kor_beatoraja_wiki/blob/main/beatoraja%20bat/beatoraja_down.bat)** 을 실행하면 됩니다.
 
-OS 버전에 맞는 [Openjdk17](https://docs.aws.amazon.com/ko_kr/corretto/latest/corretto-17-ug/downloads-list.html) 또는 [Openjdk21](https://docs.aws.amazon.com/corretto/latest/corretto-21-ug/downloads-list.html)와, [Javafx](https://gluonhq.com/products/javafx/)를 다운로드 합니다.
+OS 종류에 맞는 [Openjdk17](https://docs.aws.amazon.com/ko_kr/corretto/latest/corretto-17-ug/downloads-list.html) 또는 [Openjdk21](https://docs.aws.amazon.com/corretto/latest/corretto-21-ug/downloads-list.html)와, [Javafx](https://gluonhq.com/products/javafx/)를 다운로드 합니다.
 
 **주의 : 일반적으로 Openjdk 사용 시 LTS 버전 사용을 권장합니다. 해당 정보는 [여기서](https://endoflife.date/java) 확인할 수 있습니다.(Release에 LTS가 표기된 버전이 LTS 버전입니다. LTS 버전의 Openjdk는 17 / 21입니다.**
 
