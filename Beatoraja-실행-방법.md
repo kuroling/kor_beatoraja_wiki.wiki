@@ -2,11 +2,11 @@ Beatoraja는 **https://mocha-repository.info/download.php 에서** 다운로드 
 
 최신 릴리즈의 Beatoraja는 Latest Release 항목으로 제공됩니다.
 
-현재 [Mocha-ir](https://mocha-repository.info/download/) 에서 제공되는 최신 버전은 0.8.6 버전으로, 다음과 같이 제공되고 있습니다.
+현재 [Mocha-ir](https://mocha-repository.info/download/) 에서 제공되는 최신 버전은 0.8.8 버전으로, 다음과 같이 제공되고 있습니다.
 
-[beatoraja-0.8.6-jre-win64](https://mocha-repository.info/download/beatoraja0.8.6-jre-win64.zip)
+[beatoraja-0.8.8-jre-win64](https://mocha-repository.info/download/beatoraja0.8.8-jre-win64.zip)
 
-[beatoraja-0.8.6-modernchic](https://mocha-repository.info/download/beatoraja0.8.6-modernchic.zip)
+[beatoraja-0.8.8-modernchic](https://mocha-repository.info/download/beatoraja0.8.8-modernchic.zip
 
 -jre-win64로 끝나는 버전은 윈도우 64bit OS용 Java가 포함되어 배포되는 버전이나, 일본어 윈도우를 바탕으로 제작되어 있어 추가 설정이 필요합니다.
 
